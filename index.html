@@ -1,0 +1,1625 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rodrigue Gbadou | Spécialiste Automatisation Digitale · Candidature LegalPlace</title>
+  <meta name="description" content="Candidature de Rodrigue Gbadou pour LegalPlace. Spécialiste en automatisation digitale, intégrations CMS et workflows no-code." />
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&display=swap" rel="stylesheet" />
+
+  <style>
+    /* ===========================
+       GLOBAL RESETS & BASE
+    =========================== */
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      color: #020202;
+      background-color: #ffffff;
+      font-size: 16px;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* ===========================
+       COLOR PALETTE
+    =========================== */
+    :root {
+      --lp-blue: #005BC1;
+      --lp-blue-dark: #0049a3;
+      --lp-blue-light: #e8f0fc;
+      --lp-text: #666666;
+      --lp-dark: #020202;
+      --lp-white: #ffffff;
+      --lp-border: #e5e7eb;
+      --lp-bg-light: #f8f9fb;
+    }
+
+    /* ===========================
+       TYPOGRAPHY
+    =========================== */
+    h1, h2, h3, h4, h5 {
+      font-family: 'Inter', sans-serif;
+      font-weight: 700;
+      color: var(--lp-dark);
+      line-height: 1.2;
+    }
+
+    p {
+      color: var(--lp-text);
+    }
+
+    /* ===========================
+       TOP BAR
+    =========================== */
+    #top-bar {
+      background-color: var(--lp-blue-light);
+      border-bottom: 1px solid #d0dff5;
+      padding: 8px 0;
+      font-size: 13px;
+      color: var(--lp-blue);
+    }
+
+    #top-bar a {
+      color: var(--lp-blue);
+      text-decoration: none;
+      font-weight: 600;
+      transition: opacity 0.2s;
+    }
+
+    #top-bar a:hover {
+      opacity: 0.75;
+    }
+
+    /* ===========================
+       NAVBAR
+    =========================== */
+    #main-nav {
+      background-color: #ffffff;
+      border-bottom: 1px solid var(--lp-border);
+      padding: 14px 0;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 1px 8px rgba(0, 0, 0, 0.06);
+      transition: box-shadow 0.3s;
+    }
+
+    .navbar-brand img {
+      height: 32px;
+      width: auto;
+    }
+
+    .nav-link {
+      color: #020202 !important;
+      font-size: 14px;
+      font-weight: 500;
+      padding: 6px 14px !important;
+      border-radius: 6px;
+      transition: background-color 0.2s, color 0.2s;
+    }
+
+    .nav-link:hover {
+      background-color: var(--lp-blue-light);
+      color: var(--lp-blue) !important;
+    }
+
+    .btn-nav-cta {
+      background-color: var(--lp-blue);
+      color: #ffffff !important;
+      font-size: 14px;
+      font-weight: 600;
+      padding: 9px 20px;
+      border-radius: 5px;
+      border: none;
+      text-decoration: none;
+      transition: background-color 0.2s, transform 0.15s;
+      display: inline-block;
+    }
+
+    .btn-nav-cta:hover {
+      background-color: var(--lp-blue-dark);
+      color: #ffffff !important;
+      transform: translateY(-1px);
+    }
+
+    /* ===========================
+       BUTTONS
+    =========================== */
+    .btn-primary-lp {
+      background-color: var(--lp-blue);
+      color: #ffffff;
+      border: 2px solid var(--lp-blue);
+      border-radius: 5px;
+      font-weight: 600;
+      font-size: 15px;
+      padding: 13px 28px;
+      text-decoration: none;
+      display: inline-block;
+      transition: background-color 0.2s, transform 0.15s, box-shadow 0.2s;
+      cursor: pointer;
+    }
+
+    .btn-primary-lp:hover {
+      background-color: var(--lp-blue-dark);
+      color: #ffffff;
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(0, 91, 193, 0.3);
+    }
+
+    .btn-secondary-lp {
+      background-color: transparent;
+      color: var(--lp-blue);
+      border: 2px solid var(--lp-blue);
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 15px;
+      padding: 13px 28px;
+      text-decoration: none;
+      display: inline-block;
+      transition: background-color 0.2s, color 0.2s, transform 0.15s;
+      cursor: pointer;
+    }
+
+    .btn-secondary-lp:hover {
+      background-color: var(--lp-blue);
+      color: #ffffff;
+      transform: translateY(-2px);
+    }
+
+    .btn-white-outline {
+      background-color: transparent;
+      color: #ffffff;
+      border: 2px solid rgba(255,255,255,0.7);
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 15px;
+      padding: 13px 28px;
+      text-decoration: none;
+      display: inline-block;
+      transition: background-color 0.2s, color 0.2s, transform 0.15s;
+    }
+
+    .btn-white-outline:hover {
+      background-color: rgba(255,255,255,0.15);
+      color: #ffffff;
+      border-color: #ffffff;
+      transform: translateY(-2px);
+    }
+
+    .btn-white-solid {
+      background-color: #ffffff;
+      color: var(--lp-blue);
+      border: 2px solid #ffffff;
+      border-radius: 5px;
+      font-weight: 700;
+      font-size: 15px;
+      padding: 13px 28px;
+      text-decoration: none;
+      display: inline-block;
+      transition: background-color 0.2s, transform 0.15s, box-shadow 0.2s;
+    }
+
+    .btn-white-solid:hover {
+      background-color: var(--lp-blue-light);
+      color: var(--lp-blue);
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+    }
+
+    /* ===========================
+       HERO SECTION
+    =========================== */
+    #hero {
+      padding: 100px 0 90px;
+      background: linear-gradient(160deg, #f0f6ff 0%, #ffffff 60%);
+      overflow: hidden;
+      position: relative;
+    }
+
+    #hero::before {
+      content: '';
+      position: absolute;
+      top: -80px;
+      right: -120px;
+      width: 600px;
+      height: 600px;
+      background: radial-gradient(circle, rgba(0, 91, 193, 0.06) 0%, transparent 70%);
+      border-radius: 50%;
+      pointer-events: none;
+    }
+
+    .hero-heading {
+      font-size: clamp(38px, 5vw, 58px);
+      font-weight: 900;
+      line-height: 1.08;
+      letter-spacing: -1.5px;
+      color: var(--lp-dark);
+      margin-bottom: 24px;
+    }
+
+    .hero-heading .accent {
+      color: var(--lp-blue);
+    }
+
+    .hero-sub {
+      font-size: 18px;
+      color: #555;
+      line-height: 1.7;
+      max-width: 580px;
+      margin-bottom: 40px;
+    }
+
+    .hero-cta-group {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-bottom: 56px;
+    }
+
+    /* Trust badges */
+    .trust-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      padding-top: 12px;
+      border-top: 1px solid var(--lp-border);
+    }
+
+    .trust-badge {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 13px;
+      font-weight: 500;
+      color: #444;
+      background: #ffffff;
+      border: 1px solid var(--lp-border);
+      border-radius: 100px;
+      padding: 7px 16px;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.05);
+    }
+
+    .trust-badge .trust-icon {
+      width: 8px;
+      height: 8px;
+      background-color: #22c55e;
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+
+    /* Hero visual */
+    .hero-visual {
+      background: #ffffff;
+      border: 1px solid var(--lp-border);
+      border-radius: 16px;
+      padding: 32px;
+      box-shadow: 0 20px 60px rgba(0, 91, 193, 0.1), 0 4px 20px rgba(0,0,0,0.06);
+      position: relative;
+    }
+
+    .hero-visual-header {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 24px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--lp-border);
+    }
+
+    .profile-avatar {
+      width: 52px;
+      height: 52px;
+      background: linear-gradient(135deg, var(--lp-blue), #3b82f6);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 20px;
+      font-weight: 700;
+      color: #ffffff;
+      flex-shrink: 0;
+    }
+
+    .profile-info .name {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--lp-dark);
+      margin: 0;
+    }
+
+    .profile-info .role {
+      font-size: 12px;
+      color: var(--lp-text);
+      margin: 0;
+    }
+
+    .status-dot {
+      width: 9px;
+      height: 9px;
+      background: #22c55e;
+      border-radius: 50%;
+      margin-left: auto;
+      box-shadow: 0 0 0 3px rgba(34, 197, 94, 0.2);
+    }
+
+    .stat-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+
+    .stat-item {
+      background: var(--lp-bg-light);
+      border-radius: 10px;
+      padding: 14px 16px;
+      text-align: center;
+    }
+
+    .stat-item .stat-val {
+      font-size: 22px;
+      font-weight: 900;
+      color: var(--lp-blue);
+      display: block;
+    }
+
+    .stat-item .stat-label {
+      font-size: 11px;
+      color: var(--lp-text);
+      font-weight: 500;
+    }
+
+    .skill-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+    }
+
+    .skill-tag {
+      font-size: 12px;
+      font-weight: 500;
+      padding: 5px 12px;
+      border-radius: 100px;
+      background: var(--lp-blue-light);
+      color: var(--lp-blue);
+    }
+
+    /* ===========================
+       SECTION GENERAL
+    =========================== */
+    section {
+      padding: 88px 0;
+    }
+
+    .section-label {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--lp-blue);
+      margin-bottom: 12px;
+      display: block;
+    }
+
+    .section-title {
+      font-size: clamp(28px, 3.5vw, 40px);
+      font-weight: 800;
+      letter-spacing: -0.5px;
+      margin-bottom: 16px;
+    }
+
+    .section-sub {
+      font-size: 17px;
+      color: var(--lp-text);
+      max-width: 540px;
+    }
+
+    /* ===========================
+       VALUE PROP CARDS
+    =========================== */
+    #value-prop {
+      background-color: var(--lp-bg-light);
+    }
+
+    .value-card {
+      background: #ffffff;
+      border: 1px solid var(--lp-border);
+      border-radius: 12px;
+      padding: 32px;
+      height: 100%;
+      transition: box-shadow 0.25s, transform 0.25s, border-color 0.25s;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .value-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+      background: linear-gradient(90deg, var(--lp-blue), #3b82f6);
+      opacity: 0;
+      transition: opacity 0.25s;
+    }
+
+    .value-card:hover {
+      box-shadow: 0 12px 40px rgba(0, 91, 193, 0.12);
+      transform: translateY(-4px);
+      border-color: #c0d8f5;
+    }
+
+    .value-card:hover::before {
+      opacity: 1;
+    }
+
+    .value-card-icon {
+      font-size: 36px;
+      margin-bottom: 16px;
+      display: block;
+    }
+
+    .value-card-title {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--lp-dark);
+      margin-bottom: 10px;
+    }
+
+    .value-card-desc {
+      font-size: 15px;
+      color: var(--lp-text);
+      line-height: 1.6;
+      margin: 0;
+    }
+
+    /* ===========================
+       WHY ME SECTION
+    =========================== */
+    #why-me {
+      background-color: #ffffff;
+      border-top: 1px solid var(--lp-border);
+      border-bottom: 1px solid var(--lp-border);
+    }
+
+    .why-item {
+      text-align: center;
+      padding: 20px;
+      position: relative;
+    }
+
+    .why-item:not(:last-child)::after {
+      content: '';
+      position: absolute;
+      right: 0;
+      top: 20%;
+      height: 60%;
+      width: 1px;
+      background: var(--lp-border);
+    }
+
+    .why-title {
+      font-size: 20px;
+      font-weight: 800;
+      color: var(--lp-blue);
+      margin-bottom: 8px;
+    }
+
+    .why-desc {
+      font-size: 14px;
+      color: var(--lp-text);
+      margin: 0;
+    }
+
+    /* ===========================
+       SKILLS TABS
+    =========================== */
+    #skills {
+      background-color: var(--lp-bg-light);
+    }
+
+    .nav-tabs-lp {
+      border-bottom: 2px solid var(--lp-border);
+      gap: 4px;
+      flex-wrap: wrap;
+    }
+
+    .nav-tabs-lp .nav-link {
+      color: var(--lp-text) !important;
+      font-size: 14px;
+      font-weight: 600;
+      border: none;
+      border-bottom: 3px solid transparent;
+      border-radius: 0;
+      padding: 10px 18px !important;
+      background: transparent;
+      transition: color 0.2s, border-color 0.2s;
+      margin-bottom: -2px;
+    }
+
+    .nav-tabs-lp .nav-link:hover {
+      color: var(--lp-blue) !important;
+      background: transparent;
+    }
+
+    .nav-tabs-lp .nav-link.active {
+      color: var(--lp-blue) !important;
+      border-bottom: 3px solid var(--lp-blue);
+      background: transparent;
+    }
+
+    .skill-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: #ffffff;
+      border: 1px solid var(--lp-border);
+      border-radius: 100px;
+      padding: 10px 20px;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--lp-dark);
+      transition: border-color 0.2s, background 0.2s, color 0.2s, transform 0.15s;
+    }
+
+    .skill-pill:hover {
+      border-color: var(--lp-blue);
+      background: var(--lp-blue-light);
+      color: var(--lp-blue);
+      transform: translateY(-2px);
+    }
+
+    .skill-pill .pill-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--lp-blue);
+      flex-shrink: 0;
+    }
+
+    .tab-content-lp {
+      padding-top: 36px;
+    }
+
+    /* ===========================
+       EXPERIENCE TIMELINE
+    =========================== */
+    #experience {
+      background-color: #ffffff;
+    }
+
+    .timeline {
+      position: relative;
+      padding-left: 32px;
+    }
+
+    .timeline::before {
+      content: '';
+      position: absolute;
+      left: 9px;
+      top: 8px;
+      bottom: 8px;
+      width: 2px;
+      background: linear-gradient(180deg, var(--lp-blue), #c0d8f5);
+    }
+
+    .timeline-item {
+      position: relative;
+      margin-bottom: 48px;
+    }
+
+    .timeline-item:last-child {
+      margin-bottom: 0;
+    }
+
+    .timeline-dot {
+      position: absolute;
+      left: -27px;
+      top: 6px;
+      width: 16px;
+      height: 16px;
+      background: var(--lp-blue);
+      border-radius: 50%;
+      border: 3px solid #ffffff;
+      box-shadow: 0 0 0 2px var(--lp-blue);
+    }
+
+    .timeline-badge {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--lp-blue);
+      background: var(--lp-blue-light);
+      border-radius: 100px;
+      padding: 4px 12px;
+      margin-bottom: 10px;
+    }
+
+    .timeline-title {
+      font-size: 19px;
+      font-weight: 700;
+      color: var(--lp-dark);
+      margin-bottom: 4px;
+    }
+
+    .timeline-period {
+      font-size: 13px;
+      color: var(--lp-text);
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .timeline-period .period-dot {
+      width: 4px;
+      height: 4px;
+      background: var(--lp-text);
+      border-radius: 50%;
+    }
+
+    .timeline-desc {
+      font-size: 15px;
+      color: var(--lp-text);
+      line-height: 1.7;
+      margin: 0;
+    }
+
+    /* ===========================
+       PROJECTS
+    =========================== */
+    #projects {
+      background-color: var(--lp-bg-light);
+    }
+
+    .project-card {
+      background: #ffffff;
+      border: 1px solid var(--lp-border);
+      border-radius: 12px;
+      padding: 0;
+      height: 100%;
+      overflow: hidden;
+      transition: box-shadow 0.25s, transform 0.25s;
+    }
+
+    .project-card:hover {
+      box-shadow: 0 16px 48px rgba(0, 91, 193, 0.12);
+      transform: translateY(-5px);
+    }
+
+    .project-card-header {
+      height: 8px;
+      background: linear-gradient(90deg, var(--lp-blue), #3b82f6);
+    }
+
+    .project-card-body {
+      padding: 28px;
+    }
+
+    .project-card-icon {
+      font-size: 32px;
+      margin-bottom: 16px;
+      display: block;
+    }
+
+    .project-card-title {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--lp-dark);
+      margin-bottom: 10px;
+    }
+
+    .project-card-desc {
+      font-size: 14px;
+      color: var(--lp-text);
+      line-height: 1.65;
+      margin-bottom: 20px;
+    }
+
+    .project-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 20px;
+    }
+
+    .project-tag {
+      font-size: 11px;
+      font-weight: 600;
+      padding: 4px 10px;
+      background: var(--lp-blue-light);
+      color: var(--lp-blue);
+      border-radius: 100px;
+    }
+
+    .project-link {
+      color: var(--lp-blue);
+      font-size: 13px;
+      font-weight: 600;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: gap 0.2s;
+    }
+
+    .project-link:hover {
+      color: var(--lp-blue-dark);
+      gap: 10px;
+    }
+
+    /* ===========================
+       CTA BANNER
+    =========================== */
+    #cta-banner {
+      background: linear-gradient(135deg, var(--lp-blue) 0%, #0049a3 100%);
+      padding: 88px 0;
+      position: relative;
+      overflow: hidden;
+    }
+
+    #cta-banner::before {
+      content: '';
+      position: absolute;
+      top: -100px;
+      right: -100px;
+      width: 400px;
+      height: 400px;
+      background: rgba(255,255,255,0.04);
+      border-radius: 50%;
+    }
+
+    #cta-banner::after {
+      content: '';
+      position: absolute;
+      bottom: -80px;
+      left: -80px;
+      width: 300px;
+      height: 300px;
+      background: rgba(255,255,255,0.04);
+      border-radius: 50%;
+    }
+
+    #cta-banner h2 {
+      color: #ffffff;
+      font-size: clamp(28px, 4vw, 44px);
+      font-weight: 900;
+      letter-spacing: -0.5px;
+      margin-bottom: 16px;
+    }
+
+    #cta-banner p {
+      color: rgba(255,255,255,0.8);
+      font-size: 18px;
+      margin-bottom: 0;
+    }
+
+    .cta-buttons {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    /* ===========================
+       FOOTER
+    =========================== */
+    footer {
+      background-color: #f8f9fb;
+      border-top: 1px solid var(--lp-border);
+      padding: 56px 0 0;
+    }
+
+    footer img {
+      height: 28px;
+      width: auto;
+      margin-bottom: 12px;
+    }
+
+    .footer-copy {
+      font-size: 13px;
+      color: var(--lp-text);
+      margin: 0;
+    }
+
+    .footer-nav {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+    }
+
+    .footer-nav a {
+      color: var(--lp-text);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 500;
+      transition: color 0.2s;
+    }
+
+    .footer-nav a:hover {
+      color: var(--lp-blue);
+    }
+
+    .footer-bottom {
+      border-top: 1px solid var(--lp-border);
+      margin-top: 48px;
+      padding: 20px 0;
+    }
+
+    .footer-disclaimer {
+      font-size: 11px;
+      color: #aaa;
+      text-align: center;
+      margin: 0;
+    }
+
+    /* ===========================
+       RESPONSIVE
+    =========================== */
+    @media (max-width: 991px) {
+      section {
+        padding: 64px 0;
+      }
+
+      #hero {
+        padding: 72px 0 64px;
+      }
+
+      .hero-visual {
+        margin-top: 48px;
+      }
+
+      .why-item:not(:last-child)::after {
+        display: none;
+      }
+
+      .why-item {
+        border-bottom: 1px solid var(--lp-border);
+        padding-bottom: 24px;
+        margin-bottom: 24px;
+      }
+
+      .why-item:last-child {
+        border-bottom: none;
+        margin-bottom: 0;
+      }
+    }
+
+    @media (max-width: 767px) {
+      .hero-heading {
+        font-size: 36px;
+        letter-spacing: -0.8px;
+      }
+
+      .hero-sub {
+        font-size: 16px;
+      }
+
+      .trust-badges {
+        gap: 8px;
+      }
+
+      .section-title {
+        font-size: 28px;
+      }
+
+      .stat-row {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .cta-buttons {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .hero-cta-group {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+
+    @media (max-width: 575px) {
+      #top-bar .d-flex {
+        flex-direction: column;
+        gap: 4px;
+        text-align: center;
+      }
+    }
+
+    /* ===========================
+       UTILITIES
+    =========================== */
+    .text-blue {
+      color: var(--lp-blue);
+    }
+
+    .bg-blue-light {
+      background-color: var(--lp-blue-light);
+    }
+
+    .divider {
+      height: 1px;
+      background: var(--lp-border);
+      margin: 0;
+    }
+
+    .navbar-toggler {
+      border: 1px solid var(--lp-border);
+      border-radius: 6px;
+    }
+
+    .navbar-toggler:focus {
+      box-shadow: none;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ======================================
+       TOP BAR
+  ====================================== -->
+  <div id="top-bar">
+    <div class="container">
+      <div class="d-flex align-items-center justify-content-between">
+        <span>
+          <strong>✉️ Page personnalisée</strong> &nbsp;·&nbsp; Candidature de <strong>Rodrigue Gbadou</strong>
+        </span>
+        <a href="https://rodespe.com" target="_blank" rel="noopener">
+          Mon portfolio →
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================================
+       NAVBAR
+  ====================================== -->
+  <nav id="main-nav" class="navbar navbar-expand-lg">
+    <div class="container">
+      <!-- Logo -->
+      <a class="navbar-brand" href="#">
+        <img
+          src="https://www.legalplace.fr/wp-content/uploads/2025/02/LP-Logotype-Horizontal-Noir-3.png"
+          alt="LegalPlace"
+          onerror="this.style.display='none'; this.nextElementSibling.style.display='inline';"
+        />
+        <span style="display:none; font-weight:900; font-size:18px; color:#020202;">LegalPlace</span>
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navContent">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navContent">
+        <ul class="navbar-nav mx-auto gap-1">
+          <li class="nav-item"><a class="nav-link" href="#hero">Mon profil</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Compétences</a></li>
+          <li class="nav-item"><a class="nav-link" href="#experience">Expériences</a></li>
+          <li class="nav-item"><a class="nav-link" href="#formation">Formation</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projets</a></li>
+          <li class="nav-item"><a class="nav-link" href="#cta-banner">Contact</a></li>
+        </ul>
+        <a href="Rodrigue_Gbadou.pdf.pdf" download="Rodrigue_Gbadou_CV.pdf" class="btn-nav-cta">
+          Voir mon CV
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ======================================
+       HERO SECTION
+  ====================================== -->
+  <section id="hero">
+    <div class="container">
+      <div class="row align-items-center">
+
+        <!-- Left: Text -->
+        <div class="col-lg-6">
+          <span class="section-label">Candidature · LegalPlace 2026</span>
+
+          <h1 class="hero-heading">
+            Votre prochain spécialiste en <span class="accent">automatisation digitale.</span>
+          </h1>
+
+          <p class="hero-sub">
+            Je simplifie et automatise vos processus métier, dès le premier jour. Passionné par les outils no-code/low-code, j'identifie les frictions et je les transforme en workflows fluides et efficaces.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="https://rodespe.com" target="_blank" rel="noopener" class="btn-primary-lp">
+              Voir mon profil complet →
+            </a>
+            <a href="Rodrigue_Gbadou.pdf.pdf" download="Rodrigue_Gbadou_CV.pdf" class="btn-secondary-lp">
+              Télécharger mon CV ↓
+            </a>
+          </div>
+
+          <!-- Trust badges -->
+          <div class="trust-badges">
+            <span class="trust-badge">
+              <span class="trust-icon"></span>
+              3+ ans d'expérience en automatisation
+            </span>
+            <span class="trust-badge">
+              <span class="trust-icon"></span>
+              Spécialiste Make · n8n · Zapier
+            </span>
+            <span class="trust-badge">
+              <span class="trust-icon"></span>
+              VPS &amp; Docker maîtrisés
+            </span>
+            <span class="trust-badge">
+              <span class="trust-icon"></span>
+              Disponible à partir d'août 2026
+            </span>
+          </div>
+        </div>
+
+        <!-- Right: Visual card -->
+        <div class="col-lg-5 offset-lg-1">
+          <div class="hero-visual">
+            <div class="hero-visual-header">
+              <div class="profile-avatar">RG</div>
+              <div class="profile-info ms-3">
+                <p class="name">Rodrigue Gbadou</p>
+                <p class="role">Spécialiste Automatisation &amp; Intégrations</p>
+              </div>
+              <div class="status-dot" title="Disponible"></div>
+            </div>
+
+            <div class="stat-row">
+              <div class="stat-item">
+                <span class="stat-val">1000+</span>
+                <span class="stat-label">Intégrations CMS</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-val">80%</span>
+                <span class="stat-label">Réduction traitement</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-val">3+</span>
+                <span class="stat-label">Ans d'expérience</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-val">24h</span>
+                <span class="stat-label">Délai de prototype</span>
+              </div>
+            </div>
+
+            <div class="skill-tags">
+              <span class="skill-tag">Make</span>
+              <span class="skill-tag">n8n</span>
+              <span class="skill-tag">Zapier</span>
+              <span class="skill-tag">Airops</span>
+              <span class="skill-tag">ChatGPT</span>
+              <span class="skill-tag">Claude AI</span>
+              <span class="skill-tag">WordPress</span>
+              <span class="skill-tag">AEM</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================
+       VALUE PROPOSITION
+  ====================================== -->
+  <section id="value-prop">
+    <div class="container">
+      <div class="text-center mb-5">
+        <span class="section-label">Ma valeur ajoutée</span>
+        <h2 class="section-title">Ce que j'apporte à LegalPlace</h2>
+        <p class="section-sub mx-auto">
+          Des compétences directement actionnables pour accélérer vos opérations et réduire les frictions dans vos processus.
+        </p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-6">
+          <div class="value-card">
+            <span class="value-card-icon">⚡</span>
+            <h3 class="value-card-title">Automatisation rapide</h3>
+            <p class="value-card-desc">
+              Je prototype un workflow en quelques heures. De l'idée au déploiement, sans friction. Chaque processus répétitif est une opportunité d'économiser du temps à votre équipe.
+            </p>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="value-card">
+            <span class="value-card-icon">🔗</span>
+            <h3 class="value-card-title">Intégrations CMS &amp; API</h3>
+            <p class="value-card-desc">
+              Expérience sur des intégrations à grande échelle (1000+ entrées). Je connecte vos outils existants (CRM, CMS, services tiers) sans repartir de zéro.
+            </p>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="value-card">
+            <span class="value-card-icon">🐳</span>
+            <h3 class="value-card-title">Infrastructure maîtrisée</h3>
+            <p class="value-card-desc">
+              VPS, Docker, Linux. Je déploie mes projets en production de manière sécurisée et isolée. Pas de dépendances opaques, tout est maîtrisé de bout en bout.
+            </p>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="value-card">
+            <span class="value-card-icon">🎯</span>
+            <h3 class="value-card-title">Orienté résultats</h3>
+            <p class="value-card-desc">
+              Je cherche le problème concret, je mesure l'impact. Pas juste des automatisations pour automatiser, mais des solutions qui réduisent réellement la charge de travail.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================
+       WHY ME
+  ====================================== -->
+  <section id="why-me">
+    <div class="container">
+      <div class="text-center mb-5">
+        <span class="section-label">Pourquoi me choisir ?</span>
+        <h2 class="section-title">Ce qui me distingue</h2>
+      </div>
+
+      <div class="row">
+        <div class="col-sm-6 col-lg-3">
+          <div class="why-item">
+            <div class="why-title">Simple &amp; Efficace</div>
+            <p class="why-desc">Livrables concrets en 24–48h sans surcharge de process</p>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-3">
+          <div class="why-item">
+            <div class="why-title">Polyvalent</div>
+            <p class="why-desc">No-code, low-code et développement : je m'adapte au contexte</p>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-3">
+          <div class="why-item">
+            <div class="why-title">Proactif</div>
+            <p class="why-desc">J'identifie les problèmes avant qu'on me les signale</p>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-3">
+          <div class="why-item">
+            <div class="why-title">Autonome</div>
+            <p class="why-desc">Je gère de A à Z sans supervision constante</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================
+       SKILLS SECTION
+  ====================================== -->
+  <section id="skills">
+    <div class="container">
+      <div class="text-center mb-5">
+        <span class="section-label">Boîte à outils</span>
+        <h2 class="section-title">Mes outils &amp; compétences</h2>
+        <p class="section-sub mx-auto">
+          Un écosystème technique complet : du no-code à l'infrastructure, en passant par l'IA.
+        </p>
+      </div>
+
+      <!-- Tab nav -->
+      <ul class="nav nav-tabs-lp nav mb-0" id="skillsTabs" role="tablist">
+        <li class="nav-item" role="presentation">
+          <button class="nav-link active" id="tab-auto" data-bs-toggle="tab" data-bs-target="#pane-auto" type="button" role="tab">⚡ Automatisation</button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button class="nav-link" id="tab-dev" data-bs-toggle="tab" data-bs-target="#pane-dev" type="button" role="tab">💻 Développement</button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button class="nav-link" id="tab-infra" data-bs-toggle="tab" data-bs-target="#pane-infra" type="button" role="tab">🐳 Infrastructure</button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button class="nav-link" id="tab-ai" data-bs-toggle="tab" data-bs-target="#pane-ai" type="button" role="tab">🤖 IA &amp; Data</button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button class="nav-link" id="tab-tools" data-bs-toggle="tab" data-bs-target="#pane-tools" type="button" role="tab">🛠 Outils</button>
+        </li>
+      </ul>
+
+      <div class="tab-content tab-content-lp">
+        <!-- Automatisation -->
+        <div class="tab-pane fade show active" id="pane-auto" role="tabpanel">
+          <div class="d-flex flex-wrap gap-3">
+            <span class="skill-pill"><span class="pill-dot"></span>Make (Integromat)</span>
+            <span class="skill-pill"><span class="pill-dot"></span>n8n</span>
+            <span class="skill-pill"><span class="pill-dot"></span>Zapier</span>
+            <span class="skill-pill"><span class="pill-dot"></span>Airops</span>
+            <span class="skill-pill"><span class="pill-dot"></span>Openclaw</span>
+            <span class="skill-pill"><span class="pill-dot"></span>Webhooks</span>
+            <span class="skill-pill"><span class="pill-dot"></span>API REST</span>
+          </div>
+        </div>
+        <!-- Développement -->
+        <div class="tab-pane fade" id="pane-dev" role="tabpanel">
+          <div class="d-flex flex-wrap gap-3">
+            <span class="skill-pill"><span class="pill-dot"></span>HTML / CSS / JS</span>
+            <span class="skill-pill"><span class="pill-dot"></span>Python</span>
+            <span class="skill-pill"><span class="pill-dot"></span>WordPress</span>
+            <span class="skill-pill"><span class="pill-dot"></span>Shopify / WooCommerce</span>
+            <span class="skill-pill"><span class="pill-dot"></span>AEM</span>
+            <span class="skill-pill"><span class="pill-dot"></span>Contentools</span>
+          </div>
+        </div>
+        <!-- Infrastructure -->
+        <div class="tab-pane fade" id="pane-infra" role="tabpanel">
+          <div class="d-flex flex-wrap gap-3">
+            <span class="skill-pill"><span class="pill-dot"></span>VPS (Linux)</span>
+            <span class="skill-pill"><span class="pill-dot"></span>Docker</span>
+            <span class="skill-pill"><span class="pill-dot"></span>OpenCloud</span>
+            <span class="skill-pill"><span class="pill-dot"></span>Git / GitHub</span>
+            <span class="skill-pill"><span class="pill-dot"></span>ClickUp</span>
+          </div>
+        </div>
+        <!-- IA & Data -->
+        <div class="tab-pane fade" id="pane-ai" role="tabpanel">
+          <div class="d-flex flex-wrap gap-3">
+            <span class="skill-pill"><span class="pill-dot"></span>ChatGPT</span>
+            <span class="skill-pill"><span class="pill-dot"></span>Claude AI</span>
+            <span class="skill-pill"><span class="pill-dot"></span>Deepseek</span>
+            <span class="skill-pill"><span class="pill-dot"></span>Mistral AI</span>
+            <span class="skill-pill"><span class="pill-dot"></span>Prompt Engineering</span>
+            <span class="skill-pill"><span class="pill-dot"></span>Firecrawl / BrightData</span>
+            <span class="skill-pill"><span class="pill-dot"></span>Web Scraping</span>
+          </div>
+        </div>
+        <!-- Outils -->
+        <div class="tab-pane fade" id="pane-tools" role="tabpanel">
+          <div class="d-flex flex-wrap gap-3">
+            <span class="skill-pill"><span class="pill-dot"></span>Canva</span>
+            <span class="skill-pill"><span class="pill-dot"></span>Suite Office</span>
+            <span class="skill-pill"><span class="pill-dot"></span>SEMrush</span>
+            <span class="skill-pill"><span class="pill-dot"></span>Google Analytics</span>
+            <span class="skill-pill"><span class="pill-dot"></span>GitHub</span>
+            <span class="skill-pill"><span class="pill-dot"></span>Postman</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================
+       EXPERIENCE SECTION
+  ====================================== -->
+  <section id="experience">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-4 mb-5 mb-lg-0">
+          <span class="section-label">Parcours</span>
+          <h2 class="section-title">Expérience professionnelle</h2>
+          <p class="section-sub">
+            Un parcours orienté vers l'automatisation, l'intégration et la résolution de problèmes concrets.
+          </p>
+          <a href="https://rodespe.com" target="_blank" rel="noopener" class="btn-primary-lp mt-4" style="font-size:14px; padding: 11px 22px;">
+            CV complet →
+          </a>
+        </div>
+
+        <div class="col-lg-7 offset-lg-1">
+          <div class="timeline">
+
+            <!-- Item 1 -->
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <span class="timeline-badge">Poste actuel</span>
+              <h3 class="timeline-title">Développement web &amp; Automatisation No-Code</h3>
+              <div class="timeline-period">
+                <span>Septembre 2025 – En cours</span>
+                <span class="period-dot"></span>
+                <span>Primelis · Orléans</span>
+              </div>
+              <p class="timeline-desc">
+                Intégration de contenu (WordPress, AEM, Contentools), création de workflows no-code (Zapier, Make, N8N), prompt engineering pour outils d'IA, développement d'interfaces (HTML/CSS/JS/Python) et automatisation via API.
+              </p>
+            </div>
+
+            <!-- Item 2 -->
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <h3 class="timeline-title">Développement web &amp; Automatisation No-Code</h3>
+              <div class="timeline-period">
+                <span>Avril – Août 2025</span>
+                <span class="period-dot"></span>
+                <span>Haskn · Orléans</span>
+              </div>
+              <p class="timeline-desc">
+                Intégration de contenu (WordPress, AEM, Contentools), création de workflows no-code (Zapier, Make, N8N).
+              </p>
+            </div>
+
+            <!-- Item 3 -->
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <h3 class="timeline-title">Chargé de SEO</h3>
+              <div class="timeline-period">
+                <span>Février – Avril 2025</span>
+                <span class="period-dot"></span>
+                <span>InnovQube · Paris</span>
+              </div>
+              <p class="timeline-desc">
+                SEO, analyse de mots-clés, optimisation on-page, création de contenu optimisé, suivi des performances avec SEMrush et Google Analytics.
+              </p>
+            </div>
+
+            <!-- Item 4 -->
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <h3 class="timeline-title">Marketing digital et SEO</h3>
+              <div class="timeline-period">
+                <span>Avril – Décembre 2024</span>
+                <span class="period-dot"></span>
+                <span>Marketkit · Paris</span>
+              </div>
+              <p class="timeline-desc">
+                SEO, analyse de mots-clés, création et optimisation de contenu pour le web et les réseaux sociaux, suivi des performances avec Google Analytics.
+              </p>
+            </div>
+
+            <!-- Item 5 -->
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <h3 class="timeline-title">Community Manager</h3>
+              <div class="timeline-period">
+                <span>2021 – 2024</span>
+                <span class="period-dot"></span>
+                <span>Les Cinéphiles · Strasbourg</span>
+              </div>
+              <p class="timeline-desc">
+                Création de contenus audio et vidéo, mise en place de projets de partenariat avec des pages d'autorité.
+              </p>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================
+       PROJECTS SECTION
+  ====================================== -->
+  <section id="projects">
+    <div class="container">
+      <div class="text-center mb-5">
+        <span class="section-label">Réalisations concrètes</span>
+        <h2 class="section-title">Mes projets</h2>
+        <p class="section-sub mx-auto">
+          Des projets réels, en production, qui illustrent ma capacité à livrer de A à Z.
+        </p>
+      </div>
+
+      <div class="row g-4 justify-content-center">
+
+        <!-- Project 1 -->
+        <div class="col-md-5">
+          <div class="project-card">
+            <div class="project-card-header"></div>
+            <div class="project-card-body">
+              <span class="project-card-icon">🌐</span>
+              <h3 class="project-card-title">Portfolio Interactif</h3>
+              <p class="project-card-desc">
+                Site personnel avec visualisations 3D (Three.js), animations Framer Motion et intégration IA (Google Gemini). Hébergé en production sur VPS Docker.
+              </p>
+              <div class="project-tags">
+                <span class="project-tag">Three.js</span>
+                <span class="project-tag">Framer Motion</span>
+                <span class="project-tag">Gemini API</span>
+                <span class="project-tag">Docker</span>
+              </div>
+              <a href="https://rodespe.com" target="_blank" rel="noopener" class="project-link">
+                Voir le projet →
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="col-md-5">
+          <div class="project-card">
+            <div class="project-card-header"></div>
+            <div class="project-card-body">
+              <span class="project-card-icon">⚙️</span>
+              <h3 class="project-card-title">Workflow d'Automatisation</h3>
+              <p class="project-card-desc">
+                Prototype de workflow Make/n8n pour traitement automatique d'emails entrants et routage intelligent. Réduction du temps de traitement de 80% mesurée sur 30 jours.
+              </p>
+              <div class="project-tags">
+                <span class="project-tag">Make</span>
+                <span class="project-tag">n8n</span>
+                <span class="project-tag">API REST</span>
+                <span class="project-tag">Webhooks</span>
+              </div>
+              <a href="https://rodespe.com" target="_blank" rel="noopener" class="project-link">
+                En savoir plus →
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================
+       FORMATION SECTION
+  ====================================== -->
+  <section id="formation" style="background: var(--lp-bg-light); padding: 80px 0;">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-4 mb-5 mb-lg-0">
+          <span class="section-label">Diplômes</span>
+          <h2 class="section-title">Formation</h2>
+          <p class="section-sub">
+            Un parcours académique en lettres et management, enrichi par une spécialisation en automatisation et IA.
+          </p>
+        </div>
+        <div class="col-lg-7 offset-lg-1">
+          <div class="row g-4">
+
+            <div class="col-12">
+              <div style="background:#fff; border-radius:12px; padding:24px 28px; border:1px solid var(--lp-border); display:flex; align-items:flex-start; gap:20px;">
+                <div style="width:44px; height:44px; background:var(--lp-blue-light); border-radius:10px; display:flex; align-items:center; justify-content:center; flex-shrink:0; font-size:20px;">🎓</div>
+                <div>
+                  <div style="font-size:13px; color:var(--lp-blue); font-weight:600; margin-bottom:4px;">2024 – 2026 · La Défense</div>
+                  <h4 style="font-size:16px; font-weight:700; color:var(--lp-dark); margin:0 0 4px;">Paris École de Management (PEM)</h4>
+                  <p style="margin:0; color:var(--lp-text); font-size:14px;">Master Brand Content &amp; Management</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <div style="background:#fff; border-radius:12px; padding:24px 28px; border:1px solid var(--lp-border); display:flex; align-items:flex-start; gap:16px; height:100%;">
+                <div style="width:44px; height:44px; background:var(--lp-blue-light); border-radius:10px; display:flex; align-items:center; justify-content:center; flex-shrink:0; font-size:20px;">📚</div>
+                <div>
+                  <div style="font-size:13px; color:var(--lp-blue); font-weight:600; margin-bottom:4px;">2021 – 2023 · Strasbourg</div>
+                  <h4 style="font-size:16px; font-weight:700; color:var(--lp-dark); margin:0 0 4px;">Université de Strasbourg</h4>
+                  <p style="margin:0; color:var(--lp-text); font-size:14px;">Licence en lettres modernes</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <div style="background:#fff; border-radius:12px; padding:24px 28px; border:1px solid var(--lp-border); display:flex; align-items:flex-start; gap:16px; height:100%;">
+                <div style="width:44px; height:44px; background:var(--lp-blue-light); border-radius:10px; display:flex; align-items:center; justify-content:center; flex-shrink:0; font-size:20px;">📖</div>
+                <div>
+                  <div style="font-size:13px; color:var(--lp-blue); font-weight:600; margin-bottom:4px;">2017 – 2021 · Parakou (Bénin)</div>
+                  <h4 style="font-size:16px; font-weight:700; color:var(--lp-dark); margin:0 0 4px;">Université de Parakou</h4>
+                  <p style="margin:0; color:var(--lp-text); font-size:14px;">Licence en lettres modernes</p>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================
+       CTA BANNER
+  ====================================== -->
+  <section id="cta-banner">
+    <div class="container text-center position-relative" style="z-index:1;">
+      <h2>Prêt à automatiser vos processus ?</h2>
+      <p class="mb-5">Discutons de ce que je peux apporter à LegalPlace, concrètement et rapidement.</p>
+      <div class="cta-buttons">
+        <a href="https://rodespe.com" target="_blank" rel="noopener" class="btn-white-solid">
+          Voir mon portfolio
+        </a>
+        <a href="mailto:rodrigue.gbadou@gmail.com" class="btn-white-outline">
+          Me contacter
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================
+       FOOTER
+  ====================================== -->
+  <footer>
+    <div class="container">
+      <div class="row align-items-start g-5">
+
+        <!-- Left -->
+        <div class="col-lg-4">
+          <img
+            src="https://www.legalplace.fr/wp-content/uploads/2025/02/LP-Logotype-Horizontal-Noir-3.png"
+            alt="LegalPlace"
+            onerror="this.style.display='none';"
+          />
+          <p class="footer-copy mt-2">
+            Page réalisée par <strong>Rodrigue Gbadou</strong><br />
+            <a href="https://rodespe.com" target="_blank" rel="noopener" style="color: var(--lp-blue); text-decoration:none; font-weight:600;">rodespe.com</a>
+          </p>
+        </div>
+
+        <!-- Center -->
+        <div class="col-lg-4 d-flex justify-content-lg-center">
+          <ul class="footer-nav">
+            <li><a href="#hero">Mon profil</a></li>
+            <li><a href="#skills">Compétences</a></li>
+            <li><a href="#experience">Expériences</a></li>
+            <li><a href="#formation">Formation</a></li>
+            <li><a href="#projects">Projets</a></li>
+          </ul>
+        </div>
+
+        <!-- Right -->
+        <div class="col-lg-4 text-lg-end">
+          <p class="footer-copy">
+            © 2026 · Candidature LegalPlace
+          </p>
+          <a href="mailto:rodrigue.gbadou@gmail.com" class="btn-primary-lp mt-3" style="font-size:13px; padding: 9px 18px;">
+            rodrigue.gbadou@gmail.com →
+          </a>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="footer-bottom mt-5">
+      <div class="container">
+        <p class="footer-disclaimer">
+          Cette page est une démonstration technique réalisée dans le cadre d'une candidature chez LegalPlace. Elle n'est pas affiliée à LegalPlace SAS et ne représente pas le site officiel legalplace.fr. Logo utilisé à titre illustratif dans un contexte de candidature uniquement.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5 JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script>
+    // Sticky nav shadow on scroll
+    const nav = document.getElementById('main-nav');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 10) {
+        nav.style.boxShadow = '0 2px 16px rgba(0,0,0,0.1)';
+      } else {
+        nav.style.boxShadow = '0 1px 8px rgba(0,0,0,0.06)';
+      }
+    });
+
+    // Smooth close mobile menu on nav link click
+    document.querySelectorAll('#navContent .nav-link').forEach(link => {
+      link.addEventListener('click', () => {
+        const collapse = document.getElementById('navContent');
+        const bsCollapse = bootstrap.Collapse.getInstance(collapse);
+        if (bsCollapse) bsCollapse.hide();
+      });
+    });
+  </script>
+
+</body>
+</html>
